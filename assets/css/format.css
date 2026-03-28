@@ -1,0 +1,209 @@
+/* add icon
+--------------------------------------------------------------*/
+.pdfLink {
+	background: url(../img/icon_pdf.gif) no-repeat 20px center;
+	padding-left:45px !important;
+}
+.docLink {
+	background: url(../img/icon_word.gif) no-repeat 20px center;
+	padding-right:45px !important;
+}
+.xlsLink {
+	background: url(../img/icon_excel.gif) no-repeat 20px center;
+	padding-right:45px !important;
+}
+.rtfLink {
+	background: url(../img/icon_rtf.gif) no-repeat 20px center;
+	padding-right:45px !important;
+}
+
+
+/* common format
+--------------------------------------------------------------*/
+
+* {
+	margin:0;
+	padding:0;
+}
+
+strong {
+	font-weight:bold;
+}
+
+.clearfix:after {
+	content: " ";
+	display: block;
+	height: 0;
+	clear: both;
+	visibility: hidden;
+}
+
+.clearfix {
+	display: inline-block;
+	zoom: 100%;
+}
+/* Hides from IE-mac \*/
+* html .clearfix {
+	height: 1%;}
+.clearfix {
+	display:block;
+}
+.clr {clear:both}
+.clrR {clear:right;}
+.clrL {clear:left;}
+.fir {display:none;}
+ul {
+	list-style-type: none;
+}
+li {
+	*display: inline; /* IE7ˆÈ‰º—p */
+	*zoom: 1; /* IE7ˆÈ‰º—p */
+}
+img {border:none}
+table {	border-collapse:collapse;}
+table p {margin:0;padding:5px 0;}
+address {font-style:normal;}
+
+.borderNone {border:none !important}
+
+/*h1,h2,h3,h4,h5,h6 {font-weight:normal;line-height:130%;}*/
+
+.displayBlock {display:block !important;}
+.displayNone {display:none !important;}
+.displayInline {display:inline !important;}
+
+/* align float */
+.alignLeft {text-align:left !important}
+.alignRight {text-align:right !important}
+.alignCenter {text-align:center !important}
+.floatLeft {float:left !important}
+.floatRight {float:right !important}
+
+/* textformat */
+.fontSize1 { font-size:150%;}
+.fontSize2 { font-size:127%;}
+.fontSize3 { font-size:114%;}
+.fontSize4 { font-size:80%;}
+.fontSize5 { font-size:74%;}
+.fontSize6 { font-size:62%;}
+
+.textRed {color:#f00 !important;}
+.textRed2 {color:#b00 !important;}
+.textGreen2 {color:#0b0 !important;}
+.textBlue2 {color:#0082a8 !important;}
+.textOrange {color:#f80 !important;}
+.textPink {color:#f48 !important;}
+.textPurple {color:#70c !important;}
+
+/* bordercolor */
+.bcGreen {border-color:#7fdfbe !important;}
+.bcRed {border-color:#ff9b9b !important;}
+.bcPink {border-color:#ffb4d9 !important;}
+.bcBlue {border-color:#c9eaff !important;}
+.bcGray {border-color:#bbb !important;}
+.bcOrange {border-color:#ffd59b !important;}
+
+/* backgroundcolor */
+.bgGreen {background-color:#e1eed3 !important;}
+.bgBrightRed {background-color:#fff7f7 !important;}
+.bgYellow {background-color:#ffffe9 !important;}
+.bgRed {background-color:#ffd4d4 !important;}
+.bgPink {background-color:#ffe0ef !important;}
+.bgBlue {background-color:#eaf7ff !important;}
+.bgGray {background-color:#ddd !important;}
+.bgOrange {background-color:#ffefd8 !important;}
+
+/* width */
+.width10 {width:10% !important;}
+.width15 {width:15% !important;}
+.width20 {width:20% !important;}
+.width30 {width:30% !important;}
+.width40 {width:40% !important;}
+.width45 {width:45% !important;}
+.width50 {width:50% !important;}
+.width55 {width:55% !important;}
+.width60 {width:60% !important;}
+.width65 {width:65% !important;}
+.width70 {width:70% !important;}
+.width80 {width:80% !important;}
+.width90 {width:90% !important;}
+.width100 {width:100% !important;}
+
+/* margin-bottom */
+.marginAuto {margin-left:auto;margin-right:auto !important;}
+.marginBottom0 {margin-bottom:0px !important;}
+.marginBottom10 {margin-bottom:10px !important;}
+.marginBottom20 {margin-bottom:20px !important;}
+.marginBottom30 {margin-bottom:30px !important;}
+.marginBottom40 {margin-bottom:40px !important;}
+.marginBottom50 {margin-bottom:50px !important;}
+.marginBottom60 {margin-bottom:60px !important;}
+.marginBottom70 {margin-bottom:70px !important;}
+.marginBottom80 {margin-bottom:80px !important;}
+.marginBottom90 {margin-bottom:90px !important;}
+
+/* margin-left,margin-right */
+.marginLeft0 {margin-left:0px !important;}
+.marginLeft10 {margin-left:10px !important;}
+.marginLeft20 {margin-left:20px !important;}
+.marginLeft30 {margin-left:30px !important;}
+.marginLeft40 {margin-left:40px !important;}
+.marginLeft50 {margin-left:50px !important;}
+.marginRight0 {margin-right:0px !important;}
+.marginRight10 {margin-right:10px !important;}
+.marginRight20 {margin-right:20px !important;}
+.marginRight30 {margin-right:30px !important;}
+.marginRight40 {margin-right:40px !important;}
+.marginRight50 {margin-right:50px !important;}
+
+/* margin-top */
+.marginTop0 { margin-top:0px !important; }
+.marginTop10 { margin-top:10px !important; }
+.marginTop20 { margin-top:20px !important; }
+.marginTop30 { margin-top:30px !important; }
+.marginTop40 { margin-top:40px !important; }
+.marginTop50 { margin-top:50px !important; }
+.marginTop60 { margin-top:60px !important; }
+.marginTop70 { margin-top:70px !important; }
+.marginTop80 { margin-top:80px !important; }
+.marginTop90 { margin-top:90px !important; }
+.marginTop100 { margin-top:100px !important; }
+
+/* padding-top */
+.paddingTop0 { padding-top:0px !important; }
+.paddingTop10 { padding-top:10px !important; }
+.paddingTop20 { padding-top:20px !important; }
+.paddingTop30 { padding-top:30px !important; }
+.paddingTop40 { padding-top:40px !important; }
+.paddingTop50 { padding-top:50px !important; }
+.paddingTop60 { padding-top:60px !important; }
+.paddingTop70 { padding-top:70px !important; }
+.paddingTop80 { padding-top:80px !important; }
+.paddingTop90 { padding-top:90px !important; }
+.paddingTop100 { padding-top:100px !important; }
+
+/* padding-bottom */
+.paddingBottom0 {padding-bottom:0px !important;}
+.paddingBottom10 {padding-bottom:10px !important;}
+.paddingBottom20 {padding-bottom:20px !important;}
+.paddingBottom30 {padding-bottom:30px !important;}
+.paddingBottom40 {padding-bottom:40px !important;}
+.paddingBottom50 {padding-bottom:50px !important;}
+.paddingBottom60 {padding-bottom:60px !important;}
+.paddingBottom70 {padding-bottom:70px !important;}
+.paddingBottom80 {padding-bottom:80px !important;}
+.paddingBottom90 {padding-bottom:90px !important;}
+
+/* padding-left,padding-right */
+.paddingLeft0 {padding-left:0px !important;}
+.paddingLeft10 {padding-left:10px !important;}
+.paddingLeft20 {padding-left:20px !important;}
+.paddingLeft30 {padding-left:30px !important;}
+.paddingLeft40 {padding-left:40px !important;}
+.paddingLeft50 {padding-left:50px !important;}
+.paddingRight0 {padding-right:0px !important;}
+.paddingRight10 {padding-right:10px !important;}
+.paddingRight20 {padding-right:20px !important;}
+.paddingRight30 {padding-right:30px !important;}
+.paddingRight40 {padding-right:40px !important;}
+.paddingRight50 {padding-right:50px !important;}

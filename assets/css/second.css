@@ -1,0 +1,96 @@
+/* second.css
+--------------------------------------------------------------*/
+
+div.flexBox_sb {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+div.flexBox_sb figure.column_2 {
+    width: 49.5%;
+    max-width: 540px;
+    box-sizing: border-box;
+    margin-bottom: 0.5rem;
+}
+
+div.flexBox_sb figure.column_2 .null {
+    width: 49.5%;
+    box-sizing: border-box;
+}
+
+div.flexBox_sb figure.column_3 {
+    width: 33%;
+    /*max-width: 320px;
+    padding: 5px;*/
+    box-sizing: border-box;
+}
+
+div.flexBox_sb:after {
+    content: "";
+    display: block;
+    width: 49.5%;
+    height: 0;
+}
+
+div.flexBox_sb figure.column_3 .null {
+    width: 33%;
+    /*max-width: 320px;
+    padding: 5px;*/
+    box-sizing: border-box;
+}
+
+div.flexBox_sb figure.column_4 {
+    width: 24%;
+    /*max-width: 320px;
+    padding: 5px;*/
+    box-sizing: border-box;
+}
+
+div.flexBox_sb figure.column_4 .null {
+    width: 24%;
+    /*max-width: 320px;
+    padding: 5px;*/
+    box-sizing: border-box;
+    display: none;
+}
+
+div.flexBox_sb figure img {
+    vertical-align: bottom;
+    line-height: 1.0em;
+    box-shadow: 0 1px 4px 0 #c1c1c1;
+}
+
+figure.pie_chart {
+    width: fit-content;
+    height: fit-content;
+    margin: 0 auto;
+}
+
+address.co_details {
+    font-size: 1.2rem;
+    border: 1px solid #555;
+    padding: 1.2rem 1.8rem;
+    width: fit-content;
+    margin: 0 auto 50px;
+    font-family: Arial, 'Kosugi', "ÉqÉâÉMÉmäpÉS Pro W3", "Hiragino Kaku Gothic Pro", "ÉÅÉCÉäÉI", Meiryo, Arial, Verdana, "ÇlÇr ÇoÉSÉVÉbÉN", sans-serif
+}
+
+/*Media Queries*/
+
+@media screen and (max-width:600px) {
+    div.flexBox_sb {
+        display: block;
+    }
+
+    div.flexBox_sb figure.column_2,
+    div.flexBox_sb figure.column_3,
+    div.flexBox_sb figure.column_4 {
+        width: 100%;
+        margin: 1rem auto;
+    }
+
+    address.co_details {
+        font-size: 0.9rem;
+    }
+}
